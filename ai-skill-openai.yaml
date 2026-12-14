@@ -1,0 +1,4 @@
+interface:
+  display_name: "通用外贸客户开发 Skill"
+  short_description: "全品类找客、分级及多语言沟通，通过Gmail与WhatsApp官方API审批发送"
+  default_prompt: "使用 $ai-skill，读取产品或目录，动态研究合格买家，生成当地语言消息和中文参考，通过工作区自己的Gmail和WhatsApp Business官方API沟通，默认先审核后发送。"
